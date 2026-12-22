@@ -34,7 +34,7 @@ jobs:
         run: bun run build
 
       - name: Lint
-        run: bun run lint
+        run: bun lint
 
       - name: Run tests
         run: bun run test
