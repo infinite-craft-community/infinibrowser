@@ -32,19 +32,15 @@
     "./package.json": "./package.json"
   },
   "scripts": {
-    "lint": "oxlint",
-    "format": "oxfmt",
+    "lint": "bun lint",
     "build": "bunx --bun tsdown",
     "test": "bun test --dots",
     "prepublishOnly": "bun run build"
   },
   "devDependencies": {
     "@gameroman/config": "0.3.0",
-    "@types/bun": "1.4.4",
-    "oxfmt": "0.75.0",
-    "oxlint": "1.90.0",
-    "oxlint-tsgolint": "7.0.2005",
-    "tsdown": "0.23.4",
-    "typescript": "7.0.2"
+    "@types/bun": "1.5.0",
+    "tsdown": "0.23.11",
+    "typescript": "7.1.2"
   }
 }
